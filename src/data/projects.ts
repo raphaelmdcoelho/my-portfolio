@@ -69,6 +69,20 @@ export const projects: Project[] = [
     liveUrl: 'https://raphaelmdcoelho.github.io/physical/',
     imageUrl: '/my-portfolio/images/physcal-thumbnail.png',
   },
+  {
+    id: 'eshelf',
+    title: 'EShelf',
+    description: {
+      en:
+        'A digital bookshelf for organizing notes. Create notes with items and pages, color-code them, and switch between light and dark themes. React front end built on my Grass DS design system, with a small Node + SQLite API and Docker deployment on my own VPS.',
+      pt:
+        'Uma estante digital para organizar anotações. Crie notas com itens e páginas, organize-as por cor e alterne entre os temas claro e escuro. Front end em React usando meu design system Grass DS, com uma pequena API em Node + SQLite e deploy via Docker na minha própria VPS.',
+    },
+    tags: ['React', 'Vite', 'Node.js', 'SQLite', 'Docker', 'Grass DS'],
+    repoUrl: 'https://github.com/raphaelmdcoelho/eshelf',
+    liveUrl: 'http://143.95.187.39/',
+    imageUrl: '/my-portfolio/images/eshelf-thumbnail.png',
+  },
 ];
 
 /** A project with its text resolved to a single language. */
