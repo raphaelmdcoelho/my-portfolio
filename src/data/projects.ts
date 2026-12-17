@@ -80,7 +80,7 @@ export const projects: Project[] = [
     },
     tags: ['React', 'Vite', 'Node.js', 'SQLite', 'Docker', 'Grass DS'],
     repoUrl: 'https://github.com/raphaelmdcoelho/eshelf',
-    liveUrl: 'http://143.95.187.39/',
+    liveUrl: 'https://rabb.com.br',
     imageUrl: '/my-portfolio/images/eshelf-thumbnail.png',
   },
 ];
