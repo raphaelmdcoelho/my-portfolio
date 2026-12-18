@@ -50,9 +50,9 @@ export const projects: Project[] = [
       pt:
         'Um aplicativo web para gerenciar minha coleção de Pokémon Trading Card Game. Acompanhe as cartas que eu tenho e organize-as em um fichário digital.',
     },
-    tags: ['Angular', 'TypeScript', 'CSS', 'Supabase'],
+    tags: ['Angular', 'TypeScript', 'CSS', 'SQLite'],
     repoUrl: 'https://github.com/raphaelmdcoelho/pull-binder',
-    liveUrl: 'https://pull-binder.pages.dev/login',
+    liveUrl: 'https://pullbinder.rabb.com.br',
     imageUrl: '/my-portfolio/images/pull-binder-thumbnail.png',
   },
   {
