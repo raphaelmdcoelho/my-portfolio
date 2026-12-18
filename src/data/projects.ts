@@ -66,7 +66,7 @@ export const projects: Project[] = [
     },
     tags: ['React', 'TypeScript', 'Vite', 'CSS'],
     repoUrl: 'https://github.com/raphaelmdcoelho/physical',
-    liveUrl: 'https://raphaelmdcoelho.github.io/physical/',
+    liveUrl: 'https://physcal.rabb.com.br',
     imageUrl: '/my-portfolio/images/physcal-thumbnail.png',
   },
   {
