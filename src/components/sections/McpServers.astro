@@ -1,0 +1,31 @@
+---
+import { mcpServers } from '../../data/mcp-servers';
+import { getLang, loc, useTranslations } from '../../i18n/utils';
+
+const lang = getLang(Astro.currentLocale);
+const t = useTranslations(lang);
+---
+
+<section id="mcp-servers" class="section" aria-label={t.mcp.aria}>
+  <div class="content-wrap">
+    <h2 class="section-title reveal reveal-left"><span>#</span> {t.mcp.title}</h2>
+    <div class="section-divider reveal"></div>
+
+    {
+      mcpServers.length === 0 ? (
+        <p class="reveal font-mono text-sm" style="color: var(--color-muted);">{t.mcp.empty}</p>
+      ) : (
+        <ul class="grid gap-4 md:grid-cols-2 reveal-stagger">
+          {mcpServers.map((s) => (
+            <li class="p-5" style="border: 1px solid var(--color-border); border-radius: 0.5rem;">
+              <a href={s.repoUrl} target="_blank" rel="noopener noreferrer" class="font-mono" style="color: var(--color-accent);">
+                {s.name}
+              </a>
+              <p class="mt-2 text-sm" style="color: var(--color-muted);">{loc(s.description, lang)}</p>
+            </li>
+          ))}
+        </ul>
+      )
+    }
+  </div>
+</section>
