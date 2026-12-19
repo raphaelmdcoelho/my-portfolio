@@ -12,6 +12,7 @@ const en = {
     experience: 'Experience',
     skills: 'Skills',
     projects: 'Projects',
+    mcp: 'MCP Servers',
     blog: 'Blog',
     contact: 'Contact',
     home: 'Home',
@@ -54,6 +55,12 @@ const en = {
     aria: 'Skills and tech stack',
     title: 'Skills & Tech Stack',
     categories: { frontend: 'Frontend', backend: 'Backend', devops: 'DevOps', tools: 'Tools' },
+  },
+
+  mcp: {
+    aria: 'MCP servers',
+    title: 'MCP Servers',
+    empty: 'Coming soon.',
   },
 
   projects: {
@@ -126,6 +133,7 @@ const pt: typeof en = {
     experience: 'Experiência',
     skills: 'Habilidades',
     projects: 'Projetos',
+    mcp: 'Servidores MCP',
     blog: 'Blog',
     contact: 'Contato',
     home: 'Início',
@@ -168,6 +176,12 @@ const pt: typeof en = {
     aria: 'Habilidades e stack de tecnologias',
     title: 'Habilidades & Stack',
     categories: { frontend: 'Frontend', backend: 'Backend', devops: 'DevOps', tools: 'Ferramentas' },
+  },
+
+  mcp: {
+    aria: 'Servidores MCP',
+    title: 'Servidores MCP',
+    empty: 'Em breve.',
   },
 
   projects: {
