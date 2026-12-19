@@ -5,13 +5,14 @@ interface Props {
 const { name } = Astro.props;
 ---
 
-<span class="skill-badge font-mono text-sm px-6 py-3.5 rounded-lg border transition-all duration-200 cursor-default">
+<span class="skill-badge font-mono text-sm rounded-lg border transition-all duration-200 cursor-default">
   {name}
 </span>
 
 <style>
   /* Carved-in look: dark inset shadow on top/left, faint light rim on the bottom edge */
   .skill-badge {
+    padding: 0.875rem 1.5rem; /* set here: the global `* { padding: 0 }` reset overrides Tailwind utilities */
     color: var(--color-text);
     border-color: rgba(0, 0, 0, 0.5);
     background: var(--color-bg);
