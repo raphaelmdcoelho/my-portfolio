@@ -83,6 +83,20 @@ export const projects: Project[] = [
     liveUrl: 'https://eshelf.rabb.com.br',
     imageUrl: '/my-portfolio/images/eshelf-thumbnail.png',
   },
+  {
+    id: 'garmr',
+    title: 'Garmr',
+    description: {
+      en:
+        'My own identity provider. An OpenID Connect server with passkey (WebAuthn) sign-in, invites, sessions, an admin console, client app management and an audit log, so my apps share a single login. Built with Fastify and SQLite on top of my Grass DS design system.',
+      pt:
+        'Meu próprio provedor de identidade. Um servidor OpenID Connect com login por passkey (WebAuthn), convites, sessões, console de administração, gerenciamento de aplicações cliente e log de auditoria, para que meus apps compartilhem um único login. Feito com Fastify e SQLite sobre o meu design system Grass DS.',
+    },
+    tags: ['TypeScript', 'Fastify', 'OpenID Connect', 'WebAuthn', 'Docker', 'Grass DS'],
+    repoUrl: 'https://github.com/raphaelmdcoelho/garmr',
+    liveUrl: '',
+    imageUrl: '/my-portfolio/images/garmr-thumbnail.png',
+  },
 ];
 
 /** A project with its text resolved to a single language. */
