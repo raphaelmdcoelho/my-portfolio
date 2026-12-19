@@ -94,7 +94,7 @@ export const projects: Project[] = [
     },
     tags: ['TypeScript', 'Fastify', 'OpenID Connect', 'WebAuthn', 'Docker', 'Grass DS'],
     repoUrl: 'https://github.com/raphaelmdcoelho/garmr',
-    liveUrl: '',
+    liveUrl: 'https://auth.rabb.com.br',
     imageUrl: '/my-portfolio/images/garmr-thumbnail.png',
   },
 ];
