@@ -97,6 +97,18 @@ export const projects: Project[] = [
     liveUrl: 'https://auth.rabb.com.br',
     imageUrl: '/my-portfolio/images/garmr-thumbnail.png',
   },
+  {
+    id: 'bkgen',
+    title: 'bkgen',
+    description: {
+      en: 'A web app built with React and Vite, hosted on my own domain.',
+      pt: 'Um aplicativo web feito com React e Vite, hospedado no meu próprio domínio.',
+    },
+    tags: ['React', 'Vite'],
+    repoUrl: '',
+    liveUrl: 'https://bkgen.rabb.com.br/',
+    imageUrl: '/my-portfolio/images/bkgen-thumbnail.svg',
+  },
 ];
 
 /** A project with its text resolved to a single language. */
